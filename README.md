@@ -14,7 +14,7 @@ Built with Tauri — lightweight and elegant.
 
 - 🖼️ **Three Spray Modes** — Static VTF / Animated Spray / Distance-Blended Spray
 - 🔍 **VTF Viewer** — Open existing static, animated, and distance spray VTF files
-- 🎞️ **GIF Frame Extraction** — Split a GIF into frame images ready for building animated sprays
+- 🎞️ **GIF Frame Extraction** — Split a GIF into PNG frame images ready for building animated sprays
 - 📦 **Batch Conversion** — Convert up to 99 images into static sprays at once, with drag-to-reorder
 - 🎬 **Live Preview** — Animated and distance sprays show a live preview of the result in the left panel
 - 🎨 **DXT Compression** — DXT1 / DXT5 / RGBA8888 with alpha channel support
