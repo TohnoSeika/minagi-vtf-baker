@@ -95,24 +95,31 @@ Left 4 Dead 2 を起動し、「オプション」→「マルチプレイヤー
 ## 🖼 スクリーンショット
 
 ![静止VTF 変換](screenshots/1.2.0/ja/JP-01.png)
+
 *静止VTF 変換*
 
 ![静止VTF バッチ変換](screenshots/1.2.0/ja/JP-02.png)
+
 *静止VTF バッチ変換*
 
 ![動画VTF 変換](screenshots/1.2.0/ja/JP-03.png)
+
 *動画VTF 変換*
 
 ![距離VTF 変換](screenshots/1.2.0/ja/JP-04.png)
+
 *距離VTF 変換*
 
 ![設定画面](screenshots/1.2.0/ja/JP-05.png)
+
 *設定画面*
 
 ![VTF ビューア](screenshots/1.2.0/ja/JP-06.png)
+
 *VTF ビューア*
 
 ![GIF フレーム抽出](screenshots/1.2.0/ja/JP-07.png)
+
 *GIF フレーム抽出*
 
 ---

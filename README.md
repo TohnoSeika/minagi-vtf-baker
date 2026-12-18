@@ -95,24 +95,31 @@ Open Left 4 Dead 2, go to **Options** → **Multiplayer** → **Import custom sp
 ## 🖼 Screenshots
 
 ![Static VTF conversion](screenshots/1.2.0/en/EN-01.png)
+
 *Static VTF conversion*
 
 ![Static VTF batch conversion](screenshots/1.2.0/en/EN-02.png)
+
 *Static VTF batch conversion*
 
 ![Animated VTF conversion](screenshots/1.2.0/en/EN-03.png)
+
 *Animated VTF conversion*
 
 ![Distance VTF conversion](screenshots/1.2.0/en/EN-04.png)
+
 *Distance VTF conversion*
 
 ![Settings](screenshots/1.2.0/en/EN-05.png)
+
 *Settings*
 
 ![VTF viewer](screenshots/1.2.0/en/EN-06.png)
+
 *VTF viewer*
 
 ![GIF frame extraction](screenshots/1.2.0/en/EN-07.png)
+
 *GIF frame extraction*
 
 ---

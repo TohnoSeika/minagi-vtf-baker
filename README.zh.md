@@ -95,24 +95,31 @@
 ## 🖼 截图
 
 ![静态 VTF 转换](screenshots/1.2.0/zh/CN-01.png)
+
 *静态 VTF 转换*
 
 ![静态 VTF 批量转换](screenshots/1.2.0/zh/CN-02.png)
+
 *静态 VTF 批量转换*
 
 ![动态 VTF 转换](screenshots/1.2.0/zh/CN-03.png)
+
 *动态 VTF 转换*
 
 ![渐变 VTF 转换](screenshots/1.2.0/zh/CN-04.png)
+
 *渐变 VTF 转换*
 
 ![设置界面](screenshots/1.2.0/zh/CN-05.png)
+
 *设置界面*
 
 ![VTF 查看功能](screenshots/1.2.0/zh/CN-06.png)
+
 *VTF 查看功能*
 
 ![GIF 提取帧功能](screenshots/1.2.0/zh/CN-07.png)
+
 *GIF 提取帧功能*
 
 ---
