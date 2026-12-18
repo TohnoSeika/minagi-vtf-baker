@@ -136,7 +136,7 @@ Download the latest installer from the [Releases](https://github.com/TohnoSeika/
 
 ### v1.2.0
 - 🔍 Added a VTF viewer, supporting all three spray types: static, animated, and distance
-- 🎞️ Added GIF frame extraction
+- 🎞️ Added GIF frame extraction, supporting exporting GIFs as static PNG sequences
 - 🎬 Added smooth drag-to-reorder to the Animated and Distance image lists
 - 🖼️ Added a DXT1 (other uses) format on the Static tab
 - 🔍 After rechecking <https://developer.valvesoftware.com/wiki/VTF_(Valve_Texture_Format)>, confirmed that Static VTF at 256×256 supports up to 15 frames
