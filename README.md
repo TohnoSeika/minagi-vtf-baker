@@ -59,7 +59,7 @@ Built with Tauri — lightweight and elegant.
 
 ### 3. GIF Frame Extraction
 
-- The app cannot convert a GIF directly into a VTF, but it can split a GIF into individual static images for building animated sprays.
+- The app cannot convert a GIF directly into a VTF, but it can split a GIF into individual static PNG images for building animated sprays.
 - Drop a GIF file into the window (one at a time); the "Extract GIF Frames" window opens automatically and shows how many frames the GIF contains.
 - Click "Start" and wait for extraction to finish. When done, you can click "Open Folder" to view the results, or "Close" to return.
 - Files are output to a `<GIF name>_frames` folder in the same directory as the GIF.
