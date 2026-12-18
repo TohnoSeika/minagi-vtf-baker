@@ -13,6 +13,9 @@ Built with Tauri — lightweight and elegant.
 ## ✨ Features
 
 - 🖼️ **Three Spray Modes** — Static VTF / Animated Spray / Distance-Blended Spray
+- 🔍 **VTF Viewer** — Open existing static, animated, and distance spray VTF files
+- 🎞️ **GIF Frame Extraction** — Split a GIF into frame images ready for building animated sprays
+- 📦 **Batch Conversion** — Convert up to 99 images into static sprays at once, with drag-to-reorder
 - 🎬 **Live Preview** — Animated and distance sprays show a live preview of the result in the left panel
 - 🎨 **DXT Compression** — DXT1 / DXT5 / RGBA8888 with alpha channel support
 - 🔄 **Sampling Methods** — Anisotropic / Bilinear / Nearest Neighbor
@@ -27,6 +30,8 @@ Built with Tauri — lightweight and elegant.
 
 ## 📖 Usage
 
+### 1. Image Conversion
+
 | Action | Description |
 |:---|:---|
 | 🖱️ **Drop an image** | Drag & drop onto the left panel, or click to select a file |
@@ -38,7 +43,27 @@ Built with Tauri — lightweight and elegant.
 
 > 🖱️ Frames and layers are sorted by file name when added (so `frame2` comes before `frame10`).  
 > Drag any row in the list to adjust the order — both animated and distance sprays are order-sensitive.  
-> Frames accept the same formats as static images: **PNG / JPG / BMP / WEBP**. GIF images are rejected.
+> Frames accept the same formats as static images: **PNG / JPG / BMP / WEBP**. GIF images are rejected (use "GIF Frame Extraction" below to split them into PNG first).
+
+#### 📦 Batch Conversion (Static VTF)
+
+1. Drag in or select **2 or more** images at once on the "Static" tab to enter batch conversion mode.
+2. Keep dragging images into the list, or click the hint area below the list to add more — up to **99 images**.
+3. Drag rows in the list to reorder them; the row number becomes the final output index.
+4. Click "Convert" and choose a parent folder to output the batch conversion results.
+
+### 2. VTF Viewer
+
+- Drag an existing `.vtf` file anywhere into the window to view its contents.
+- The right panel displays file information such as file name, type, size, format, frame count, file size, and alpha channel.
+
+### 3. GIF Frame Extraction
+
+- The app cannot convert a GIF directly into a VTF, but it can split a GIF into individual static images for building animated sprays.
+- Drop a GIF file into the window (one at a time); the "Extract GIF Frames" window opens automatically and shows how many frames the GIF contains.
+- Click "Start" and wait for extraction to finish. When done, you can click "Open Folder" to view the results, or "Close" to return.
+- Files are output to a `<GIF name>_frames` folder in the same directory as the GIF.
+- A single GIF can have up to **500 frames** extracted.
 
 ---
 
@@ -69,13 +94,26 @@ Open Left 4 Dead 2, go to **Options** → **Multiplayer** → **Import custom sp
 
 ## 🖼 Screenshots
 
-![Main interface](screenshots/en/EN-01.jpg)
+![Static VTF conversion](screenshots/1.2.0/en/EN-01.png)
+*Static VTF conversion*
 
-![Drag & drop image](screenshots/en/EN-02.jpg)
+![Static VTF batch conversion](screenshots/1.2.0/en/EN-02.png)
+*Static VTF batch conversion*
 
-![Settings panel](screenshots/en/EN-03.jpg)
+![Animated VTF conversion](screenshots/1.2.0/en/EN-03.png)
+*Animated VTF conversion*
 
-![Conversion result](screenshots/en/EN-04.jpg)
+![Distance VTF conversion](screenshots/1.2.0/en/EN-04.png)
+*Distance VTF conversion*
+
+![Settings](screenshots/1.2.0/en/EN-05.png)
+*Settings*
+
+![VTF viewer](screenshots/1.2.0/en/EN-06.png)
+*VTF viewer*
+
+![GIF frame extraction](screenshots/1.2.0/en/EN-07.png)
+*GIF frame extraction*
 
 ---
 
@@ -83,11 +121,25 @@ Open Left 4 Dead 2, go to **Options** → **Multiplayer** → **Import custom sp
 
 Download the latest installer from the [Releases](https://github.com/TohnoSeika/minagi-vtf-baker/releases) page.
 
-> 💡 Current version **v1.1.0**, ~6MB installer. A portable (no-install) version is also available.
+> 💡 Current version **v1.2.0**, ~6MB installer. A portable (no-install) version is also available.
 
 ---
 
 ## 📋 Changelog
+
+### v1.2.0
+- 🔍 Added a VTF viewer, supporting all three spray types: static, animated, and distance
+- 🎞️ Added GIF frame extraction
+- 🎬 Added smooth drag-to-reorder to the Animated and Distance image lists
+- 🖼️ Added a DXT1 (other uses) format on the Static tab
+- 🔍 After rechecking <https://developer.valvesoftware.com/wiki/VTF_(Valve_Texture_Format)>, confirmed that Static VTF at 256×256 supports up to 15 frames
+- 🖼️ Added output resolution options to Animated VTF (512×512 up to 3 frames / 256×256 up to 15 frames / 128×128 up to 63 frames)
+- 📦 Added batch conversion to Static VTF: convert up to 99 images in one go, with drag-to-reorder, per-item removal, and clear-all
+- 📂 Added an option to open the output folder after conversion
+- 💾 Added auto-save to a custom output directory (optional)
+- 🖼️ Added a checkerboard background to previews of images with transparency
+- 🎨 Extensively optimized performance, UI, and user experience
+- 🎉 v1.2.0 release
 
 ### v1.1.0
 - 🎬 Added a live animated preview on the Animated tab (the preview may not exactly match the in-game animation)
