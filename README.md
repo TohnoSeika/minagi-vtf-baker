@@ -8,6 +8,9 @@ A Windows desktop tool that converts PNG / JPG / BMP / WEBP images into **L4D2-c
 Supports static, animated, and distance-blended sprays.  
 Built with Tauri — lightweight and elegant.
 
+20270101:
+The cpui edition is now officially released — no longer depends on WebView2, with lower memory usage, higher efficiency, and faster conversion. Its features and interface are identical to the Tauri edition.
+
 ---
 
 ## ✨ Features
@@ -133,6 +136,11 @@ Download the latest installer from the [Releases](https://github.com/TohnoSeika/
 ---
 
 ## 📋 Changelog
+
+### v1.2.0 cpui
+- 🎉 The cpui edition is now officially released
+- 🚀 No longer depends on WebView2; lower memory usage, higher efficiency, and faster conversion
+- ✨ Features and interface are identical to the Tauri edition
 
 ### v1.2.0
 - 🔍 Added a VTF viewer, supporting all three spray types: static, animated, and distance
